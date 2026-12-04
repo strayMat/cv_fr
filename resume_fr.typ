@@ -1,4 +1,4 @@
-#import "@preview/modern-cv:0.6.0": *
+#import "@preview/modern-cv:0.10.0": *
 
 
 #show: resume.with(
@@ -9,19 +9,26 @@
     phone: "(+33)6 37 82 65 67",
     github: "strayMat",
     //linkedin: "#link('https://example.com')[See example.com]",
-    homepage: "https://info.m2dou.fr/",
+    //homepage: "https://info.m2dou.fr/",
     //scholar: "https://scholar.google.com/citations?user=lXOz9tkAAAAJ&hl=fr&oi=sra",
     address: "20 rue Eugène Varlin, 75010 Paris, France",
     positions: (
       "Data analyst",
       "Statisticien",
     ),
-    language: "fr",
   ),
-  date: datetime.today().display(),
+  language: "fr",
+  profile-picture: none,
   accent-color: rgb("#196722"),
 )
 #show link: underline
+
+// Icônes : emojis classiques
+#let email-icon = box[✉]
+#let phone-icon = box[📞]
+#let github-icon = box[💻]
+#let homepage-icon = box[⌂]
+#let address-icon = box[⌖]
 
 = Postes
 
