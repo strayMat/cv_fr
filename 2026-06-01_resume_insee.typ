@@ -39,7 +39,7 @@
 ]
 
 #resume-entry(
-  title: "Professeur d’économétrie, Ensae",
+  title: "Enseignant d’économétrie, Ensae",
   location: "Palaiseau, France",
   date: "Janvier 2025 - aujourd'hui",
 )
